@@ -14,3 +14,6 @@ IN PROGRESS
 * jest
 
 Note: All coding was done in vanilla javascript, css, and html. No outside frameworks or libraries were used.
+
+## Pull Request, Issue, and Branching Strategy
+IN PROGRESS

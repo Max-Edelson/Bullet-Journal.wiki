@@ -6,3 +6,11 @@ In the same GitHub action that automatically lints javascript code in the ```col
 
 ## Automatic Unit Testing
 IN PROGRESS
+
+## Tools Used
+* eslint
+* prettier
+* jsdoc
+* jest
+
+Note: All coding was done in vanilla javascript, css, and html. No outside frameworks or libraries were used.

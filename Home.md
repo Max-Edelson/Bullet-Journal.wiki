@@ -1,1 +1,1 @@
-Welcome to the BananaNotes wiki!
+# Welcome to the BananaNotes wiki!

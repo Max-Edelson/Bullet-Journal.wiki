@@ -6,7 +6,7 @@
 * Logic loops
 * Describing constant variables
 
-### Comments should be above their respective target and there should be a space between the double slashes (//) and the message.
+Note: Comments should be above their respective target and there should be a space between the double slashes (//) and the message.
 
 ## Rules of whitespace
 * Tabs will be used for indenting (one tab equals two spaces).

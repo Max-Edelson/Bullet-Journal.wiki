@@ -14,28 +14,28 @@ When you first open the app, you will be confronted with our rapid logging page.
 ### **Monthly Log**
 The monthly log contains all the notes, tasks, and events for each day in a given month. In the calender view, clicking on a day will open up the daily log for that day. Clicking on an item in a day will open up a window with information for that day. In the list view, all notes, tasks, and events are vertically listed in chronological order.
 
-![Rapid Logging Page](~/specs/screenshots/../../../specs/screenshots/monthly_log_calender_v1.png)
-**Calender view of the monthly log**
+[[https://github.com/Max-Edelson/cse110-sp21-group16/blob/main/specs/screenshots/monthly_log_calender_v1.png|alt=monthly_log_calendar_v1]]
+**Calendar view of the monthly log**
 
-![Rapid Logging Page](~/specs/screenshots/../../../specs/screenshots/monthly_log_list_v1.png)
+[[https://github.com/Max-Edelson/cse110-sp21-group16/blob/main/specs/screenshots/monthly_log_calender_v1.png|alt=monthly_log_calendar_v1]]
 **List view of the monthly log**
 
 ### **Daily Log**
 The daily log contains all the information for a given day and all information from the rapid log is sent to the daily log if it was inserted in the item-view page. Information is added to the log through migration from the rapid log.
-![Rapid Logging Page](~/specs/screenshots/../../../specs/screenshots/daily_log_v1.png)
+[[https://github.com/Max-Edelson/cse110-sp21-group16/blob/main/specs/screenshots/daily_log_v1.png|alt=daily_log_v1]]
 **Daily log**
 
 ### **Future Log**
 The future log contains a limited amout of notes, tasks, and events (up to eight) for each month up to six months from the current month. Clicking on an item in a list will open up information about the item. Information is added to the log through migration from the rapid log.
-![Rapid Logging Page](~/specs/screenshots/../../../specs/screenshots/future_log_v1.png)
+[[https://github.com/Max-Edelson/cse110-sp21-group16/blob/main/specs/screenshots/future_log_v1.png|alt=future_log_v1]]
 **Future log**
 
 ### **Custom Log**
 The custom log is where the user can make lists that are not necessarily time based. There are two different types of custom logs, one is where the items are listed out one after the other and the other type is where entries are listed out one after the other. An example of a list custom log is where a user simply lists the
-![Rapid Logging Page](~/specs/screenshots/../../../specs/screenshots/future_log_v1.png)
+[[https://github.com/Max-Edelson/cse110-sp21-group16/blob/main/specs/screenshots/future_log_v1.png|alt=future_log_v1]]
 **List style custom log**
 
-![Rapid Logging Page](~/specs/screenshots/../../../specs/screenshots/future_log_v1.png)
+[[https://github.com/Max-Edelson/cse110-sp21-group16/blob/main/specs/screenshots/future_log_v1.png|alt=future_log_v1]]
 **Entry style custom log**
 # TODO: REPLACE WITH SCREENSHOTS OF CUSTOM LOG
 

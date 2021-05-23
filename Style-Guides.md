@@ -50,4 +50,5 @@ Note: Comments should be above their respective target and there should be a spa
 # File Naming
 * File names should be all underpass with underscores separating words and hyphens between parts of dates
 *       Ex. file_example_1_05-23-2021.md
-* Single digit dates should be converted to double digits (i.e. 5-23-2021 -> 05-23-2021)
+* Single digit dates should be converted to double digits 
+*       Ex. 5-23-2021 -> 05-23-2021

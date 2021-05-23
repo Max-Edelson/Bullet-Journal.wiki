@@ -37,3 +37,16 @@ Note: Comments should be above their respective target and there should be a spa
 
 * Group together css elements that are similar.
 * No whitespace between css elements.
+
+# Pull Request and Issue Style Guide
+* There should be a concise (3-6 words), descriptive title
+* There must be a more in-depth summary in the description area
+* Appropriate labels should be attached (1-5 labels)
+* All involved parties should be assigned to the pull request or issue
+
+# Dates
+* Dates should be in the form of MM-DD-YYYY
+
+# File Naming
+* File names should be all underpass with underscores separating words and hyphens between parts of dates
+* Ex. file_example_1_05-23-2021.md

@@ -39,11 +39,12 @@ Note: Comments should be above their respective target and there should be a spa
 * No whitespace between css elements.
 
 # Pull Request and Issue Style Guide
-* There should be a concise (3-6 words), descriptive title
-* There must be a more in-depth summary in the description area
-* Appropriate labels should be attached (1-5 labels)
-* All involved parties should be assigned to the pull request or issue
+* There should be a concise (3-6 words), descriptive title.
+* There must be a more in-depth summary in the description area.
+* Appropriate labels should be attached (1-5 labels).
+* All involved parties should be assigned to the pull request or issue.
 * When merging into the ```main``` branch, a pull request is required and both the description should be in past tense.
+* When a pull request is open and in need of review, do not allow it to wait too long.
 
 # Committing
 * Each commit should have a concise, descriptive summary of the changes and should be in past tense as the changes already happened.
@@ -52,7 +53,7 @@ Note: Comments should be above their respective target and there should be a spa
 * Dates should be in the form of MM-DD-YYYY
 
 # File Naming
-* File names should be all underpass with underscores separating words and hyphens between parts of dates
+* File names should be all underpass with underscores separating words and hyphens between parts of dates.
 *       Ex. file_example_1_05-23-2021.md
-* Single digit dates should be converted to double digits 
+* Single digit dates should be converted to double digits.
 *       Ex. 5-23-2021 -> 05-23-2021

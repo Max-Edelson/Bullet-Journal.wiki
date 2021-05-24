@@ -18,6 +18,9 @@ Note: Comments should be above their respective target and there should be a spa
 * Variable and functions must have regular and intuitive names.
 * Camel case for everything except for file names which use underscores between words and no capitals.
 * Magic numbers or strings (never changing variables) should be named in all caps.
+* Single digit dates should be converted to double digits for file names.
+*       Ex. 5-23-2021 -> 05-23-2021
+* New branch names should use hyphens (-) and not underscores (_).
 
 ## Coding patterns to follow
 * Functions that are related should be placed next to each other if possible, and if not possible, should be as close as possible
@@ -51,9 +54,3 @@ Note: Comments should be above their respective target and there should be a spa
 
 # Dates
 * Dates should be in the form of MM-DD-YYYY
-
-# File Naming
-* File names should be all underpass with underscores separating words and hyphens between parts of dates.
-*       Ex. file_example_1_05-23-2021.md
-* Single digit dates should be converted to double digits.
-*       Ex. 5-23-2021 -> 05-23-2021

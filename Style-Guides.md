@@ -46,11 +46,15 @@ Note: Comments should be above their respective target and there should be a spa
 * There must be a more in-depth summary in the description area.
 * Appropriate labels should be attached (1-5 labels).
 * All involved parties should be assigned to the pull request or issue.
-* When merging into the ```main``` branch, a pull request is required and both the description should be in past tense.
+* When merging into the ```main``` branch, a pull request is required and the description should be exist.
 * When a pull request is open and in need of review, do not allow it to wait too long.
+* Pull requests and issues should be in present tense.
 
 # Committing
-* Each commit should have a concise, descriptive summary of the changes and should be in past tense as the changes already happened.
+* Each commit should have a concise, descriptive summary of the changes and should be in present tense.
+* If a commit introduces a new feature or fixes a bug, they should be as follows:
+*        Feature: ........
+*        Bug Fix: ........
 
 # Dates
 * Dates should be in the form of MM-DD-YYYY

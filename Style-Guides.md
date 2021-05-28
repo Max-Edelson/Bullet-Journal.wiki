@@ -51,7 +51,9 @@ Note: Comments should be above their respective target and there should be a spa
 * Pull requests and issues should be in present tense.
 
 # Committing
-* Each commit should have a concise, descriptive summary of the changes and should be in present tense.
+* Each commit should have a concise, descriptive summary of the change.
+* The first letter of the commit should be capitalized
+* The commit should be in present tense.
 * If a commit introduces a new feature or fixes a bug, they should be as follows:
 *        FEATURE: ........
 *        BUG FIX: ........

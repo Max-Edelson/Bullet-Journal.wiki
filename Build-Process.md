@@ -16,4 +16,33 @@ IN PROGRESS
 Note: All coding was done in vanilla javascript, css, and html. No outside frameworks or libraries were used.
 
 ## Pull Request, Issue, and Branching Strategy
-IN PROGRESS
+### Pull Requests and Issues
+Pull requests and issues should be assigned to any and all involved parties, given concise titles, and be given good descriptions. Both the titles and the descriptions should be in present tense. If they are on a general theme, then the title should follow: ```THEME: ......``` <br>
+Example: ```BUG FIX: Fixing Item objects that aren't saving```.
+
+### Branches
+There should never be any redundant branches and branches created with the sole purpose of merging into the main branch should be swiftly deleted after the pull request has been merged. As soon as a branch is no longer relevant, it should be merged (if necessary) and then deleted from the remote repository. 
+
+### Labels to use
+* ```bug```
+    * Used when describing a behavior or visual aspect that is not as expected.
+* ```documentation```
+    * Used when discussing issues with code documentation.
+* ```duplicate```
+    * Used when there is repetitive code, repetitive files, or there is simply made more of something than there should be.
+* ```enhancement```
+    * Used when there is a new feature request.
+* ```help wanted```
+    * Used when someone is working on a project and needs additional support.
+* ```invalid```
+    * Used when something doesn't seem right.
+* ```linting```
+    * Used when there is an issue with the way the repository is auto-listing code.
+* ```question```
+    * Used when someone has a question.
+* ```support```
+    * Used mainly by an outside party that is having issues with the application.
+* ```unit testing```
+    * Used when there is a problem in the unit testing code or the general strategy of the application's unit tests.
+* ```wontfix```
+    * Used to indicate that something will not be worked on.

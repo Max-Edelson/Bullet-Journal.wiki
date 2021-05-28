@@ -53,8 +53,13 @@ Note: Comments should be above their respective target and there should be a spa
 # Committing
 * Each commit should have a concise, descriptive summary of the changes and should be in present tense.
 * If a commit introduces a new feature or fixes a bug, they should be as follows:
-*        Feature: ........
-*        Bug Fix: ........
+*        FEATURE: ........
+*        BUG FIX: ........
+* See an example in the [Build Process page](https://github.com/Max-Edelson/cse110-sp21-group16/wiki/Build-Process).
+
+# Creating a new branch
+* Ensure that there are no redundant branches.
+* Separate words in the branch using a hyphen (-).
 
 # Dates
 * Dates should be in the form of MM-DD-YYYY
